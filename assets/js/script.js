@@ -15,6 +15,9 @@ const translations = {
     hero_donate: "Donate",
     hero_contact: "Contact",
 
+    festival_badge: "Festival Nidaleh 2026",
+    festival_title: "Tiemoko Bih Martin of the NGO LIKOLEH Côte d’Ivoire receives the “Fierté Dan” Award at the 2026 Nidaleh Festival.",
+
     award_badge: "National Excellence Award 2026",
     award_title: "LIKOLEH receives Côte d’Ivoire’s National Excellence Award",
     award_text: "LIKOLEH CI has been honoured with the Prix d’Excellence du Meilleur Promoteur du Développement Communautaire.",
@@ -106,6 +109,9 @@ const translations = {
     hero_donate: "Faire un don",
     hero_contact: "Contact",
 
+    festival_badge: "Festival Nidaleh 2026",
+    festival_title: "Tiemoko Bih Martin de l’ONG LIKOLEH Côte d’Ivoire reçoit le prix « Fierté Dan » lors du Festival Nidaleh 2026.",
+
     award_badge: "Prix National d’Excellence 2026",
     award_title: "LIKOLEH distinguée au Prix National d’Excellence de Côte d’Ivoire",
     award_text: "LIKOLEH CI a reçu le Prix d’Excellence du Meilleur Promoteur du Développement Communautaire.",
@@ -196,6 +202,9 @@ const translations = {
     hero_text: "LIKOLEH CI arbeitet in Côte d’Ivoire, um Frauen zu stärken, Kinder zu schützen und ländliche Gemeinden durch Bildung und nachhaltige Entwicklung zu fördern.",
     hero_donate: "Spenden",
     hero_contact: "Kontakt",
+
+    festival_badge: "Festival Nidaleh 2026",
+    festival_title: "Tiemoko Bih Martin von der NGO LIKOLEH Côte d’Ivoire wird beim Festival Nidaleh 2026 mit dem Preis „Fierté Dan“ ausgezeichnet.",
 
     award_badge: "Nationaler Exzellenzpreis 2026",
     award_title: "LIKOLEH erhält Côte d’Ivoires Nationalen Exzellenzpreis",
